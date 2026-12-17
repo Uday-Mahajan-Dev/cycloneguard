@@ -1,181 +1,156 @@
 <div align="center">
 
-# 🌀 CycloneGuard
-### *Anticipate. Protect. Respond — 72 Hours Before Landfall*
+# CycloneGuard
+
+### Anticipate. Protect. Respond. 72 hours before landfall.
 
 [![Next.js](https://img.shields.io/badge/Frontend-Next.js_14-black?style=for-the-badge&logo=next.js)](https://nextjs.org/)
 [![FastAPI](https://img.shields.io/badge/Backend-FastAPI-009688?style=for-the-badge&logo=fastapi)](https://fastapi.tiangolo.com/)
 [![PostGIS](https://img.shields.io/badge/Database-PostgreSQL_%2B_PostGIS-336791?style=for-the-badge&logo=postgresql)](https://postgis.net/)
-[![Gemini AI](https://img.shields.io/badge/AI_Engine-Gemini_2.5_Flash-8E75B2?style=for-the-badge&logo=google)](https://aistudio.google.com/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](LICENSE)
+[![Gemini](https://img.shields.io/badge/AI-Gemini_2.5_Flash-8E75B2?style=for-the-badge&logo=google)](https://aistudio.google.com/)
 
-**An Autonomous 3D Geospatial Command Engine & Anticipatory Grid Defense Platform for Coastal Communities.**
+**An AI powered cyclone impact and infrastructure vulnerability forecaster for coastal communities.**
 
-[🌐 Live Command Center](https://cycloneguard.vercel.app) • [📡 Live Backend API](https://cycloneguard-api.onrender.com/docs) • [🏥 Health Diagnostics](https://cycloneguard-api.onrender.com/api/v1/health)
+[Live Command Center](https://cycloneguard.vercel.app) &nbsp;|&nbsp; [Backend API Docs](https://cycloneguard-api.onrender.com/docs) &nbsp;|&nbsp; [Health Diagnostics](https://cycloneguard-api.onrender.com/api/v1/health)
 
 </div>
 
----
+## Overview
 
-## 📌 Submission Overview
+| | |
+|:---|:---|
+| Hackathon | Build with AI: Code for Communities, Second Edition |
+| Team | Uday Mahajan and Pradnya Chaudhari |
+| Production | [cycloneguard.vercel.app](https://cycloneguard.vercel.app) |
+| Operating cost | $0 per month on free tier serverless infrastructure |
 
-* **Hackathon:** Build with AI: Code for Communities — Second Edition
-* **Team Name:** CycloneGuard Devs
-* **Team Members:** **Uday Mahajan** & **Pradnya Chaudhari**
-* **Repository:** [github.com/Uday-Mahajan-Dev/cycloneguard](https://github.com/Uday-Mahajan-Dev/cycloneguard)
-* **Production Deployment:** [cycloneguard.vercel.app](https://cycloneguard.vercel.app)
-* **Operational Cost:** **$0.00 / month** (100% Free-Tier Serverless Architecture)
+## The problem
 
----
+During severe tropical cyclones in the Bay of Bengal and the Arabian Sea, infrastructure failures cascade hours before landfall.
 
-## 🌊 The Problem vs. The CycloneGuard Solution
+* **Access isolation.** Bridges and roads feeding critical hospitals flood six to eight hours before landfall, cutting off ICU logistics.
+* **Grid failure.** Unplanned submersion of 33 kV substations causes short circuits and statewide blackouts.
+* **Relief delays.** Conventional disaster insurance and relief funds take more than 45 days after landfall to process claims.
 
-### The Reality Today: Reactive & Late
-During severe tropical cyclones in the Bay of Bengal and Arabian Sea, **infrastructure failures cascade hours before landfall**:
-* **Access Isolation:** Critical hospital feeder bridges and roads flood 6–8 hours *before* landfall, trapping ICU logistics.
-* **Grid Drowning:** Unplanned 33kV substation submersion triggers explosive short circuits and statewide blackouts.
-* **Relief Delays:** Traditional disaster insurance and relief funds take 45+ days post-landfall to process claims.
+## The approach
 
-### The Solution: Anticipatory Intelligence 72h Ahead
-**CycloneGuard** transforms disaster management from reactive post-storm relief into **pre-emptive, automated defense**:
-1. **Hydrodynamic Physics:** Models 3D storm surge inundation on NASADEM 30m elevation maps.
-2. **PostGIS Spatial Intersections:** Intersects flood polygons with critical assets (hospitals, substations, shelters).
-3. **Grounded Gemini AI Reasoning:** Synthesizes spatial matrices into executable grid-tripping schedules, evacuation priorities, and multilingual CAP bulletins.
-4. **Parametric Finance:** Automatically authorizes financial relief payouts *before* landfall when physics thresholds are breached.
+CycloneGuard moves disaster management from reactive relief to anticipatory defence.
 
----
+1. **Hydrodynamic surge modelling** on NASADEM 30 m elevation data.
+2. **PostGIS spatial intersection** of flood polygons with hospitals, substations, shelters and bridges.
+3. **Grounded Gemini reasoning** that turns the exposure matrix into grid tripping schedules, evacuation priorities and multilingual bulletins.
+4. **Parametric finance** that authorises relief payouts before landfall once physical thresholds are breached.
 
-## 🌟 19 Core System Capabilities
+## Capabilities
 
-### 🛰️ 3D Geospatial & Marine Command
-1. **3D MapLibre & Deck.gl Interactive Globe:** High-pitch, 60fps 3D terrain globe centered on Bay of Bengal.
-2. **Cyclone Track Trajectory & Range Rings:** Fani-style approach vector, storm eye marker, and 50km–200km range rings.
-3. **3D Hydrodynamic Surge Polygons:** NASADEM 30m elevation-masked inundation vectors with depth gradient shading.
-4. **Dual View Mode Switch:** Toggle between **Command Center Mode** and **Live Marine Telemetry Mode**.
-5. **Live Weather & Cloud Layers:** Real-time cloud reflectivity and precipitation radar tiles.
-6. **Landfall Countdown & Severity Banner:** Live countdown timer with color-coded threat banner (`CRITICAL / IMMINENT`).
-7. **Physical Telemetry Gauges:** Real-time dials for sustained wind, pressure drop, wave crest height, and ocean currents.
+### Geospatial and marine command
 
-### 🏗️ Spatial Engine & Physics Simulation
-8. **Interactive Infrastructure Risk Pins:** Spatial pins for 33kV substations, hospitals, shelters, and bridges.
-9. **Parametric Surge Re-Simulation Sliders:** Live wind speed (80–260 km/h) & central pressure (900–1000 hPa) sliders.
-10. **PostGIS Spatial Exposure Query Engine:** Raw SQL `ST_Intersects` spatial overlap engine with depth calculations.
-11. **Statewide Grid Tripping Protocol Manager:** Automated status tracker (`LIVE` vs. `ISOLATED / TRIPPED`) for substations.
+* Interactive 3D globe built with MapLibre GL and Deck.gl, centred on the Bay of Bengal
+* Cyclone track trajectory, storm eye marker and 50 km to 200 km range rings
+* 3D surge polygons masked by elevation, shaded by inundation depth
+* Command Center and Live Marine Telemetry view modes
+* Live cloud reflectivity and precipitation radar layers
+* Landfall countdown with a colour coded severity banner
+* Telemetry gauges for sustained wind, pressure drop, wave height and ocean currents
 
-### 🤖 Grounded Gemini AI Reasoning
-12. **Gemini 2.5 Flash Reasoning Engine:** Zero-hallucination multimodal agent using strict Pydantic JSON function calling.
-13. **Multilingual Emergency Bulletin Generator:** Automated emergency public bulletins generated in **English & Odia**.
+### Spatial engine and simulation
 
-### 📢 Response, Finance & DevOps
-14. **Common Alerting Protocol (CAP 1.2) Engine:** OASIS-compliant CAP XML alert message generator.
-15. **Multi-Channel Alert Dispatcher:** Instant dispatch via **Telegram Bot API** and live console feeds.
-16. **Live System Telemetry Terminal:** Real-time streaming console tracking DEM extrusions, grid trips, and buoy logs.
-17. **Parametric Insurance Evaluator:** Pre-landfall payout authorization engine when wind/surge thresholds are breached.
-18. **Responsive Field View:** Mobile & tablet responsive HUD with dismissible controls and touch-optimized sliders.
-19. **Production Health Diagnostics:** Public `/api/v1/health` verification suite and interactive Swagger OpenAPI docs.
+* Infrastructure risk pins for substations, hospitals, shelters and bridges
+* Parametric re simulation sliders for wind speed (80 to 260 km/h) and central pressure (900 to 1000 hPa)
+* PostGIS `ST_Intersects` exposure engine with depth calculation
+* Grid tripping protocol manager that tracks each substation as live or isolated
 
----
+### AI reasoning
 
-## 🏗️ System Architecture
+* Gemini 2.5 Flash agent constrained to strict Pydantic JSON function calling
+* Emergency public bulletins generated in English and Odia
 
+### Response, finance and operations
 
-    A[Public Weather Feeds<br/>Open-Meteo / NOAA] -->|Async Polling| B[FastAPI Backend<br/>Render.com]
-    C[Google Earth Engine<br/>NASADEM 30m DEM] -->|Surge Polygon Mask| B
-    
-    B -->|Async SQLAlchemy / asyncpg| D[(Supabase PostgreSQL<br/>+ PostGIS Extension)]
-    
-    D -->|ST_Intersects Spatial Query| E[Exposed Asset Matrix<br/>Substations / Hospitals / Shelters]
-    
-    E -->|Structured Prompt + Schema| F[Gemini 2.5 Flash AI<br/>Google AI Studio]
-    
-    F -->|Structured JSON Protocol| B
-    
-    B -->|REST API + CORS| G[Next.js 14 Frontend<br/>Vercel]
-    B -->|Markdown Alerts| H[Telegram Bot API]
-    B -->|OASIS CAP 1.2 XML| I[Command Terminals]
-    
-    G -->|3D MapLibre / Deck.gl| J[Incident Commander Dashboard]
+* Common Alerting Protocol (CAP 1.2) XML message generator
+* Alert dispatch through the Telegram Bot API and a live console feed
+* Streaming telemetry terminal for surge extrusions, grid trips and buoy logs
+* Parametric insurance evaluator for pre landfall payouts
+* Responsive layout for field use on tablets and phones
+* Public health check endpoint and interactive OpenAPI documentation
 
-🛠️ Tech Stack & $0 Free-Tier Deployment
-Component	Technology	Free Tier Provider	Operational Cost
-Frontend	Next.js 14 (App Router), TypeScript, MapLibre GL JS, Deck.gl, Tailwind CSS, shadcn/ui	Vercel	$0.00
-Backend API	FastAPI (Python 3.11), Uvicorn, Async SQLAlchemy 2.0, Pydantic v2, GeoAlchemy2	Render	$0.00
-Database	PostgreSQL 15 + PostGIS Spatial Extension	Supabase	$0.00
-AI Reasoning	Gemini 2.5 Flash (google-generativeai)	Google AI Studio	$0.00
-Earth Data	GEE NASADEM 30m, Open-Meteo API, NOAA IBTrACS	Google Earth Engine	$0.00
-Alert Channel	Telegram Bot API, CAP 1.2 XML	Telegram	$0.00
-🚀 Local Development Setup
-Prerequisites
-Node.js: v18.0 or higher
-Python: v3.11.x
-Git: Active CLI installation
-1. Clone Repository
-Bash
+## Architecture
 
+```mermaid
+graph TD
+    A[Public weather feeds<br/>Open Meteo, NOAA] -->|Async polling| B[FastAPI backend<br/>Render]
+    C[Google Earth Engine<br/>NASADEM 30 m] -->|Surge polygon mask| B
+    B -->|Async SQLAlchemy, asyncpg| D[(Supabase PostgreSQL<br/>with PostGIS)]
+    D -->|ST_Intersects| E[Exposed asset matrix<br/>Substations, hospitals, shelters]
+    E -->|Structured prompt and schema| F[Gemini 2.5 Flash]
+    F -->|Structured JSON| B
+    B -->|REST API| G[Next.js 14 frontend<br/>Vercel]
+    B -->|Alerts| H[Telegram Bot API]
+    B -->|CAP 1.2 XML| I[Command terminals]
+    G -->|MapLibre, Deck.gl| J[Incident commander dashboard]
+```
+
+## Technology
+
+| Component | Technology | Provider |
+|:---|:---|:---|
+| Frontend | Next.js 14 (App Router), TypeScript, MapLibre GL JS, Deck.gl, Tailwind CSS, shadcn/ui | Vercel |
+| Backend | FastAPI (Python 3.11), Uvicorn, async SQLAlchemy 2.0, Pydantic v2, GeoAlchemy2 | Render |
+| Database | PostgreSQL 15 with PostGIS | Supabase |
+| AI reasoning | Gemini 2.5 Flash | Google AI Studio |
+| Earth data | NASADEM 30 m, Open Meteo, NOAA IBTrACS | Google Earth Engine |
+| Alerting | Telegram Bot API, CAP 1.2 XML | Telegram |
+
+## API
+
+| Method | Endpoint | Description |
+|:---|:---|:---|
+| GET | `/api/v1/health` | Diagnostic check for PostgreSQL, PostGIS and tables |
+| GET | `/api/v1/storms/active` | Active cyclonic systems |
+| POST | `/api/v1/storms/seed-demo` | Seed a synthetic cyclone approaching the Odisha coast |
+| POST | `/api/v1/surge/simulate` | Run the surge polygon calculation |
+| GET | `/api/v1/infrastructure/exposed/{sim_id}` | PostGIS exposure query for a simulation |
+| POST | `/api/v1/infrastructure/seed-demo` | Seed ten critical assets |
+| POST | `/api/v1/gemini/analyze` | Run the cascade risk reasoning engine |
+| POST | `/api/v1/alerts/dispatch` | Send an advisory through Telegram and CAP |
+| POST | `/api/v1/insurance/evaluate/{storm_id}` | Evaluate the parametric trigger and release a payout |
+
+## Running locally
+
+Prerequisites: Node.js 18 or later and Python 3.11.
+
+```bash
 git clone https://github.com/Uday-Mahajan-Dev/cycloneguard.git
 cd cycloneguard
-2. Backend Setup
-Bash
+```
 
+Backend:
+
+```bash
 cd backend
-
-# Create & activate virtual environment
 python -m venv .venv
-# On Windows:
-.venv\Scripts\activate
-# On Mac/Linux:
-source .venv/bin/activate
-
-# Install Python dependencies
+source .venv/bin/activate        # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
-
-# Configure Environment Variables
-cp .env.example .env
-# Fill in DATABASE_URL, GOOGLE_AI_API_KEY, GEE credentials in backend/.env
-
-# Run FastAPI development server
+cp .env.example .env             # set DATABASE_URL, GOOGLE_AI_API_KEY and Earth Engine credentials
 uvicorn main:app --reload --port 8000
-Backend will start at: http://localhost:8000
-Swagger API Docs: http://localhost:8000/docs
+```
 
-3. Frontend Setup
-Bash
+The API runs at `http://localhost:8000`, with documentation at `http://localhost:8000/docs`.
 
-# Open a new terminal from the root folder
+Frontend:
+
+```bash
 cd frontend
-
-# Install Node dependencies
 npm install
-
-# Configure Environment Variables
-# Create frontend/.env.local and add:
-# NEXT_PUBLIC_API_URL=http://localhost:8000
-
-# Run Next.js development server
+echo "NEXT_PUBLIC_API_URL=http://localhost:8000" > .env.local
 npm run dev
-Frontend will start at: http://localhost:3000
+```
 
-🔗 Key API Endpoints Summary
-Method	Endpoint	Description
-GET	/api/v1/health	Diagnostic check for PostgreSQL, PostGIS, and DB tables
-GET	/api/v1/storms/active	Retrieve current active cyclonic systems
-POST	/api/v1/storms/seed-demo	Seed synthetic "Cyclone Dana" approaching Odisha coast
-POST	/api/v1/surge/simulate	Execute hydrodynamic surge polygon calculation
-GET	/api/v1/infrastructure/exposed/{sim_id}	Run PostGIS ST_Intersects spatial asset query
-POST	/api/v1/infrastructure/seed-demo	Seed 10 critical assets (substations, hospitals, shelters)
-POST	/api/v1/gemini/analyze	Run Gemini 2.5 Flash cascade risk reasoning engine
-POST	/api/v1/alerts/dispatch	Send emergency advisory via Telegram / CAP broadcast
-POST	/api/v1/insurance/evaluate/{storm_id}	Evaluate parametric trigger threshold & release payout
-👥 Team & Acknowledgments
-CycloneGuard was built for Build with AI: Code for Communities — Second Edition.
+The dashboard runs at `http://localhost:3000`.
 
-Uday Mahajan — Lead Architect, Full-Stack & Spatial Engineer (GitHub)
-Pradnya Chaudhari — AI Systems & Domain Analyst
-Special thanks to Google AI Studio, Supabase, Vercel, and Render for providing robust free-tier infrastructure that makes anticipatory disaster defense accessible to every coastal community.
+## Team
 
-<div align="center">
-🌐 Launch Live Platform • ⭐ Star Repository
+* **Uday Mahajan**, lead architect, full stack and spatial engineering
+* **Pradnya Chaudhari**, AI systems and domain analysis
 
-CycloneGuard — Protecting Coastal Communities Before the Storm Arrives.
-
-</div> ```
+Built for Build with AI: Code for Communities, Second Edition. Thanks to Google AI Studio, Supabase, Vercel and Render for the free tier infrastructure that makes anticipatory disaster defence accessible to every coastal community.
