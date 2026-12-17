@@ -150,7 +150,7 @@ The dashboard runs at `http://localhost:3000`.
 
 ## Team
 
-* **Uday Mahajan**, lead architect, full stack and spatial engineering
-* **Pradnya Chaudhari**, AI systems and domain analysis
+* **Uday Mahajan**, backend, spatial analysis engine and AI reasoning
+* **Pradnya Chaudhari**, frontend and 3D command centre interface
 
 Built for Build with AI: Code for Communities, Second Edition. Thanks to Google AI Studio, Supabase, Vercel and Render for the free tier infrastructure that makes anticipatory disaster defence accessible to every coastal community.
